@@ -1,0 +1,1 @@
+/* empty css              */try{localStorage.setItem("album-lang",document.documentElement.lang==="kk"?"kk":"ru")}catch{}const t=document.querySelector("[data-print-wrap]");t&&typeof window.print=="function"&&(t.hidden=!1,t.querySelector("[data-print]").addEventListener("click",()=>window.print()));

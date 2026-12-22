@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Альбом вариантов — выбор языка · Нұсқалар альбомы — тілді таңдау</title>
+    <script>
+      // Корень альбома: сразу на язык — сохранённый, иначе язык браузера (казахский → kk), иначе русский.
+      // Адрес и якорь сохраняются: /?variant=3#zayavka → /ru/?variant=3#zayavka.
+      (function () {
+        var l = null;
+        try { l = localStorage.getItem('album-lang'); } catch (e) {}
+        if (l !== 'ru' && l !== 'kk') l = /^kk/i.test(navigator.language || '') ? 'kk' : 'ru';
+        location.replace('/' + l + '/' + location.search + location.hash);
+      })();
+    </script>
+    <meta name="theme-color" content="#EEF2EE" />
+    <!-- цвета и шрифт — из палитры альбома (album.css), здесь только поля страницы -->
+    <style>body{margin:3rem auto;max-width:30rem;padding:0 1.25rem}</style>
+    <link rel="stylesheet" crossorigin href="/album-assets/album-CptrxEMd.css">
+  
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Альбом вариантов сайта детского сада — демо" />
+    <meta property="og:description" content="Шесть вариантов облика сайта для частного детского сада. 79 000 ₸ в год: хостинг, домен на сад, русский и казахский, правки по WhatsApp." />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:url" content="https://alishpride.github.io/" />
+    <meta property="og:image" content="https://alishpride.github.io/og-album-ru.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+  </head>
+  <body>
+    <p>Выберите язык · Тілді таңдаңыз</p>
+    <p><a href="/ru/" hreflang="ru" lang="ru">Русский</a> · <a href="/kk/" hreflang="kk" lang="kk">Қазақша</a></p>
+  </body>
+</html>

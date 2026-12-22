@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Поиск закрывает meta robots noindex на страницах: при Disallow мессенджеры не показывают превью ссылки.
